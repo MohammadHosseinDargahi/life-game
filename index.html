@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بازی زندگی | Life Game</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Vazirmatn:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{
+    margin:0;min-height:100vh;color:#fff;font-family:'Vazirmatn','Inter',system-ui,sans-serif;
+    background:
+      radial-gradient(900px 500px at 85% -10%,rgba(76,201,240,.35),transparent 60%),
+      radial-gradient(800px 500px at -10% 20%,rgba(255,183,3,.28),transparent 55%),
+      linear-gradient(160deg,#111432,#0a0d24 55%,#151033);
+    display:grid;place-items:center;padding:24px;
+  }
+  .wrap{width:min(1040px,100%)}
+  .badge{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(255,183,3,.20);border:1px solid rgba(255,183,3,.45);color:#ffe29a;font-weight:800}
+  h1{font-size:clamp(2.2rem,7vw,4.5rem);line-height:1.25;margin:16px 0 8px}
+  .en-title{direction:ltr;font-family:'Inter',sans-serif}
+  p.lead{color:#d6d8f2;line-height:2;max-width:780px;font-size:1.05rem}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin:28px 0}
+  a.card{
+    display:block;text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:28px;padding:24px;
+    background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.05));box-shadow:0 20px 50px rgba(0,0,0,.35);transition:.2s;
+  }
+  a.card:hover{transform:translateY(-5px);border-color:rgba(255,183,3,.65)}
+  .icon{font-size:3rem}
+  .card h2{margin:10px 0 8px}
+  .card p{color:#d6d8f2;line-height:1.9;margin:0}
+  .ltr{direction:ltr;text-align:left;font-family:'Inter',sans-serif}
+  .btn{display:inline-block;margin-top:16px;padding:12px 20px;border-radius:999px;background:linear-gradient(135deg,#ffb703,#ef476f);color:#fff;font-weight:900}
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;color:#d6d8f2;line-height:1.9}
+  .feature{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:20px;padding:14px}
+  footer{margin-top:26px;color:#aeb2d4;text-align:center;line-height:1.9}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <span class="badge">نسخه گرافیکی و کامل بازی زندگی • Complete Visual Life Game</span>
+  <h1>زندگی را زندگی کن؛<br>از ۱۸ سالگی تا افسانه شدن</h1>
+  <p class="lead">
+    تحصیل کن، شغل پیدا کن، ازدواج کن، بچه‌دار شو، خانه و ماشین بخر، سفر برو و سرمایه‌گذاری کن؛
+    اما مراقب بیماری، حادثه، استرس و خطر مرگ باش.
+    <span class="en-title">Study, work, marry, buy homes and cars, travel, invest — and watch your health, happiness, and death risk every year.</span>
+  </p>
+
+  <section class="cards">
+    <a class="card" href="./fa/">
+      <span class="icon">🇮🇷</span>
+      <h2>نسخه فارسی</h2>
+      <p>بازی چندنفره با گرداننده؛ هر شخص تب جدا دارد و تصمیم‌ها یکی‌یکی ثبت می‌شوند. قبل از تصمیم هر شخص ممکن است رویداد ناگهانی اتفاق بیفتد.</p>
+      <span class="btn">شروع بازی فارسی ←</span>
+    </a>
+
+    <a class="card ltr" href="./en/">
+      <span class="icon">🇬🇧</span>
+      <h2>English Version</h2>
+      <p>Multiplayer host-led life simulator. Every character has a separate tab, decisions are recorded one by one, and sudden events can strike before each decision.</p>
+      <span class="btn">Play in English →</span>
+    </a>
+
+    <a class="card" href="./life-game.html">
+      <span class="icon">🎬</span>
+      <h2>نسخه تک‌فایل دوزبانه</h2>
+      <p>یک فایل واحد با دکمه تغییر زبان فارسی/انگلیسی داخل بازی؛ برای دانلود و اجرای آسان روی کامپیوتر شخصی.</p>
+      <span class="btn">life-game.html</span>
+    </a>
+  </section>
+
+  <section class="features">
+    <div class="feature">🧭 <b>گرداننده و نوبت‌گیری</b><br>Host mode with one-by-one turns</div>
+    <div class="feature">🎲 <b>رویداد قبل از تصمیم</b><br>Sudden events before decisions</div>
+    <div class="feature">🕊️ <b>فوت عزیزان و ارث</b><br>Loved-one deaths, grief, and inheritance</div>
+    <div class="feature">🏠 🚗 ✈️ <b>خانه، ماشین و سفر</b><br>Homes, named cars, and world travel</div>
+    <div class="feature">⚙️ <b>تنظیمات زبان و ظاهر</b><br>Language, themes, density, sound, and more</div>
+  </section>
+
+  <footer>
+    بدون نیاز به نصب یا بیلد؛ فقط فایل را در مرورگر باز کنید.<br>
+    No installation or build step — just open it in a browser.
+  </footer>
+</main>
+</body>
+</html>
